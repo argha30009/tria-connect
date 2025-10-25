@@ -163,6 +163,10 @@ All business logic, UX decisions, feature implementations, and refinements were 
 
 
 
+## deployment
+https://tria-connect.vercel.app/
+
+
 ## 🔮 Future Enhancements
 
 Potential features for future iterations:
